@@ -1,0 +1,221 @@
+2025-10-02 19:23:30,004 - INFO - Found 7 files to process in 'data/candles/BANKNIFTY/2024-01-10'.
+2025-10-02 19:23:30,089 - INFO - Successfully processed and saved 5-min candles for 47400CE.parquet.gz
+2025-10-02 19:23:30,089 - INFO - Calculating bonus Fibonacci Pivot Points for 47400CE.parquet.gz...
+2025-10-02 19:23:30,091 - INFO - 
+--- Fibonacci Pivot Points ---
+2025-10-02 19:23:30,091 - INFO - Pivot (P): 36.70
+2025-10-02 19:23:30,091 - INFO - ----------------------------
+2025-10-02 19:23:30,091 - INFO - Resistance 3 (R3): 146.65
+2025-10-02 19:23:30,091 - INFO - Resistance 2 (R2): 104.65
+2025-10-02 19:23:30,091 - INFO - Resistance 1 (R1): 78.70
+2025-10-02 19:23:30,091 - INFO - ----------------------------
+2025-10-02 19:23:30,091 - INFO - Support 1 (S1): -5.30
+2025-10-02 19:23:30,091 - INFO - Support 2 (S2): -31.25
+2025-10-02 19:23:30,091 - INFO - Support 3 (S3): -73.25
+2025-10-02 19:23:30,091 - INFO - ----------------------------
+
+2025-10-02 19:23:30,116 - INFO - Successfully processed and saved 5-min candles for 47100CE.parquet.gz
+2025-10-02 19:23:30,144 - INFO - Successfully processed and saved 5-min candles for 47800PE.parquet.gz
+2025-10-02 19:23:30,183 - INFO - Successfully processed and saved 5-min candles for 46900PE.parquet.gz
+2025-10-02 19:23:30,204 - INFO - Successfully processed and saved 5-min candles for 47400PE.parquet.gz
+2025-10-02 19:23:30,229 - INFO - Successfully processed and saved 5-min candles for 47200CE.parquet.gz
+2025-10-02 19:23:30,254 - INFO - Successfully processed and saved 5-min candles for 47600CE.parquet.gz
+2025-10-02 19:23:30,254 - INFO - Processing finished.
+2025-10-02 19:23:30,254 - INFO - 5-minute candle data saved in: 'data/candles/BANKNIFTY/5min_candles'
+2025-10-02 19:23:30,254 - INFO - Check 'processing.log' for detailed logs.
+2025-10-02 19:27:09,125 - INFO - Found 7 files to process in 'data/candles/BANKNIFTY/2024-01-10'.
+2025-10-02 19:27:09,175 - INFO - Successfully processed and saved 5-min candles for 47400CE.parquet.gz
+2025-10-02 19:27:09,175 - INFO - 
+Calculating bonus Fibonacci Pivot Points for 47400CE.parquet.gz...
+2025-10-02 19:27:09,176 - INFO - 
+--- Fibonacci Pivot Points ---
+2025-10-02 19:27:09,176 - INFO - Pivot (P): 36.70
+2025-10-02 19:27:09,176 - INFO - ----------------------------
+2025-10-02 19:27:09,176 - INFO - Resistance 3 (R3): 146.65
+2025-10-02 19:27:09,176 - INFO - Resistance 2 (R2): 104.65
+2025-10-02 19:27:09,176 - INFO - Resistance 1 (R1): 78.70
+2025-10-02 19:27:09,176 - INFO - ----------------------------
+2025-10-02 19:27:09,177 - INFO - Support 1 (S1): -5.30
+2025-10-02 19:27:09,177 - INFO - Support 2 (S2): -31.25
+2025-10-02 19:27:09,177 - INFO - Support 3 (S3): -73.25
+2025-10-02 19:27:09,177 - INFO - ----------------------------
+
+2025-10-02 19:27:09,208 - INFO - Successfully processed and saved 5-min candles for 47100CE.parquet.gz
+2025-10-02 19:27:09,234 - INFO - Successfully processed and saved 5-min candles for 47800PE.parquet.gz
+2025-10-02 19:27:09,256 - INFO - Successfully processed and saved 5-min candles for 46900PE.parquet.gz
+2025-10-02 19:27:09,277 - INFO - Successfully processed and saved 5-min candles for 47400PE.parquet.gz
+2025-10-02 19:27:09,303 - INFO - Successfully processed and saved 5-min candles for 47200CE.parquet.gz
+2025-10-02 19:27:09,325 - INFO - Successfully processed and saved 5-min candles for 47600CE.parquet.gz
+2025-10-02 19:27:09,325 - INFO - Processing finished.
+2025-10-02 19:27:09,325 - INFO - 5-minute candle data saved in: 'data/candles/BANKNIFTY/5min_candles'
+2025-10-02 19:27:09,325 - INFO - Check 'processing.log' for detailed logs.
+2025-10-02 19:28:02,996 - INFO - Found 7 files to process in 'data/candles/BANKNIFTY/2024-01-10'.
+2025-10-02 19:28:03,073 - INFO - Successfully processed and saved 5-min candles for 47400CE.parquet.gz
+2025-10-02 19:28:03,073 - INFO - 
+Calculating bonus Fibonacci Pivot Points for 47400CE.parquet.gz...
+2025-10-02 19:28:03,074 - INFO - 
+--- Fibonacci Pivot Points ---
+2025-10-02 19:28:03,074 - INFO - Pivot (P): 36.70
+2025-10-02 19:28:03,074 - INFO - ----------------------------
+2025-10-02 19:28:03,074 - INFO - Resistance 3 (R3): 146.65
+2025-10-02 19:28:03,074 - INFO - Resistance 2 (R2): 104.65
+2025-10-02 19:28:03,074 - INFO - Resistance 1 (R1): 78.70
+2025-10-02 19:28:03,074 - INFO - ----------------------------
+2025-10-02 19:28:03,074 - INFO - Support 1 (S1): -5.30
+2025-10-02 19:28:03,075 - INFO - Support 2 (S2): -31.25
+2025-10-02 19:28:03,075 - INFO - Support 3 (S3): -73.25
+2025-10-02 19:28:03,075 - INFO - ----------------------------
+
+2025-10-02 19:28:03,102 - INFO - Successfully processed and saved 5-min candles for 47100CE.parquet.gz
+2025-10-02 19:28:03,134 - INFO - Successfully processed and saved 5-min candles for 47800PE.parquet.gz
+2025-10-02 19:28:03,158 - INFO - Successfully processed and saved 5-min candles for 46900PE.parquet.gz
+2025-10-02 19:28:03,192 - INFO - Successfully processed and saved 5-min candles for 47400PE.parquet.gz
+2025-10-02 19:28:03,221 - INFO - Successfully processed and saved 5-min candles for 47200CE.parquet.gz
+2025-10-02 19:28:03,244 - INFO - Successfully processed and saved 5-min candles for 47600CE.parquet.gz
+2025-10-02 19:28:03,245 - INFO - Processing finished.
+2025-10-02 19:28:03,245 - INFO - 5-minute candle data saved in: 'data/candles/BANKNIFTY/5min_candles'
+2025-10-02 19:28:03,245 - INFO - Check 'processing.log' for detailed logs.
+2025-10-02 19:35:24,200 - INFO - 
+============================================================
+2025-10-02 19:35:24,200 - INFO - Starting processing of 7 files
+2025-10-02 19:35:24,200 - INFO - Input directory: data/candles/BANKNIFTY/2024-01-10
+2025-10-02 19:35:24,200 - INFO - Output directory: data/candles/BANKNIFTY/5min_candles
+2025-10-02 19:35:24,200 - INFO - ============================================================
+
+2025-10-02 19:35:24,200 - INFO - [1/7] Processing: 47400CE.parquet.gz
+2025-10-02 19:35:24,279 - INFO -   ✓ Saved 5-min candles: 47400CE_5min.csv
+2025-10-02 19:35:24,280 - INFO - 
+==================================================
+2025-10-02 19:35:24,280 - INFO - Fibonacci Pivot Points for: 47400CE.parquet.gz
+2025-10-02 19:35:24,280 - INFO - ==================================================
+2025-10-02 19:35:24,280 - INFO - Pivot (P):         36.70
+2025-10-02 19:35:24,280 - INFO - --------------------------------------------------
+2025-10-02 19:35:24,280 - INFO - Resistance 3 (R3): 146.65
+2025-10-02 19:35:24,280 - INFO - Resistance 2 (R2): 104.65
+2025-10-02 19:35:24,280 - INFO - Resistance 1 (R1): 78.70
+2025-10-02 19:35:24,280 - INFO - --------------------------------------------------
+2025-10-02 19:35:24,280 - INFO - Support 1 (S1):    -5.30
+2025-10-02 19:35:24,280 - INFO - Support 2 (S2):    -31.25
+2025-10-02 19:35:24,280 - INFO - Support 3 (S3):    -73.25
+2025-10-02 19:35:24,280 - INFO - ==================================================
+
+2025-10-02 19:35:24,280 - INFO - [2/7] Processing: 47100CE.parquet.gz
+2025-10-02 19:35:24,321 - INFO -   ✓ Saved 5-min candles: 47100CE_5min.csv
+2025-10-02 19:35:24,322 - INFO - 
+==================================================
+2025-10-02 19:35:24,323 - INFO - Fibonacci Pivot Points for: 47100CE.parquet.gz
+2025-10-02 19:35:24,323 - INFO - ==================================================
+2025-10-02 19:35:24,323 - INFO - Pivot (P):         222.47
+2025-10-02 19:35:24,323 - INFO - --------------------------------------------------
+2025-10-02 19:35:24,323 - INFO - Resistance 3 (R3): 455.72
+2025-10-02 19:35:24,323 - INFO - Resistance 2 (R2): 366.62
+2025-10-02 19:35:24,323 - INFO - Resistance 1 (R1): 311.57
+2025-10-02 19:35:24,323 - INFO - --------------------------------------------------
+2025-10-02 19:35:24,323 - INFO - Support 1 (S1):    133.37
+2025-10-02 19:35:24,323 - INFO - Support 2 (S2):    78.32
+2025-10-02 19:35:24,323 - INFO - Support 3 (S3):    -10.78
+2025-10-02 19:35:24,323 - INFO - ==================================================
+
+2025-10-02 19:35:24,323 - INFO - [3/7] Processing: 47800PE.parquet.gz
+2025-10-02 19:35:24,349 - INFO -   ✓ Saved 5-min candles: 47800PE_5min.csv
+2025-10-02 19:35:24,349 - INFO - 
+==================================================
+2025-10-02 19:35:24,349 - INFO - Fibonacci Pivot Points for: 47800PE.parquet.gz
+2025-10-02 19:35:24,349 - INFO - ==================================================
+2025-10-02 19:35:24,349 - INFO - Pivot (P):         539.80
+2025-10-02 19:35:24,349 - INFO - --------------------------------------------------
+2025-10-02 19:35:24,349 - INFO - Resistance 3 (R3): 947.50
+2025-10-02 19:35:24,349 - INFO - Resistance 2 (R2): 791.76
+2025-10-02 19:35:24,349 - INFO - Resistance 1 (R1): 695.54
+2025-10-02 19:35:24,349 - INFO - --------------------------------------------------
+2025-10-02 19:35:24,350 - INFO - Support 1 (S1):    384.06
+2025-10-02 19:35:24,350 - INFO - Support 2 (S2):    287.84
+2025-10-02 19:35:24,350 - INFO - Support 3 (S3):    132.10
+2025-10-02 19:35:24,350 - INFO - ==================================================
+
+2025-10-02 19:35:24,350 - INFO - [4/7] Processing: 46900PE.parquet.gz
+2025-10-02 19:35:24,377 - INFO -   ✓ Saved 5-min candles: 46900PE_5min.csv
+2025-10-02 19:35:24,377 - INFO - 
+==================================================
+2025-10-02 19:35:24,377 - INFO - Fibonacci Pivot Points for: 46900PE.parquet.gz
+2025-10-02 19:35:24,377 - INFO - ==================================================
+2025-10-02 19:35:24,377 - INFO - Pivot (P):         28.97
+2025-10-02 19:35:24,377 - INFO - --------------------------------------------------
+2025-10-02 19:35:24,378 - INFO - Resistance 3 (R3): 115.72
+2025-10-02 19:35:24,378 - INFO - Resistance 2 (R2): 82.58
+2025-10-02 19:35:24,378 - INFO - Resistance 1 (R1): 62.11
+2025-10-02 19:35:24,378 - INFO - --------------------------------------------------
+2025-10-02 19:35:24,378 - INFO - Support 1 (S1):    -4.17
+2025-10-02 19:35:24,378 - INFO - Support 2 (S2):    -24.64
+2025-10-02 19:35:24,378 - INFO - Support 3 (S3):    -57.78
+2025-10-02 19:35:24,378 - INFO - ==================================================
+
+2025-10-02 19:35:24,378 - INFO - [5/7] Processing: 47400PE.parquet.gz
+2025-10-02 19:35:24,404 - INFO -   ✓ Saved 5-min candles: 47400PE_5min.csv
+2025-10-02 19:35:24,405 - INFO - 
+==================================================
+2025-10-02 19:35:24,405 - INFO - Fibonacci Pivot Points for: 47400PE.parquet.gz
+2025-10-02 19:35:24,405 - INFO - ==================================================
+2025-10-02 19:35:24,405 - INFO - Pivot (P):         154.07
+2025-10-02 19:35:24,405 - INFO - --------------------------------------------------
+2025-10-02 19:35:24,405 - INFO - Resistance 3 (R3): 556.67
+2025-10-02 19:35:24,405 - INFO - Resistance 2 (R2): 402.87
+2025-10-02 19:35:24,405 - INFO - Resistance 1 (R1): 307.86
+2025-10-02 19:35:24,405 - INFO - --------------------------------------------------
+2025-10-02 19:35:24,405 - INFO - Support 1 (S1):    0.27
+2025-10-02 19:35:24,405 - INFO - Support 2 (S2):    -94.74
+2025-10-02 19:35:24,405 - INFO - Support 3 (S3):    -248.53
+2025-10-02 19:35:24,405 - INFO - ==================================================
+
+2025-10-02 19:35:24,405 - INFO - [6/7] Processing: 47200CE.parquet.gz
+2025-10-02 19:35:24,429 - INFO -   ✓ Saved 5-min candles: 47200CE_5min.csv
+2025-10-02 19:35:24,430 - INFO - 
+==================================================
+2025-10-02 19:35:24,430 - INFO - Fibonacci Pivot Points for: 47200CE.parquet.gz
+2025-10-02 19:35:24,430 - INFO - ==================================================
+2025-10-02 19:35:24,430 - INFO - Pivot (P):         150.50
+2025-10-02 19:35:24,430 - INFO - --------------------------------------------------
+2025-10-02 19:35:24,430 - INFO - Resistance 3 (R3): 337.30
+2025-10-02 19:35:24,430 - INFO - Resistance 2 (R2): 265.94
+2025-10-02 19:35:24,430 - INFO - Resistance 1 (R1): 221.86
+2025-10-02 19:35:24,430 - INFO - --------------------------------------------------
+2025-10-02 19:35:24,430 - INFO - Support 1 (S1):    79.14
+2025-10-02 19:35:24,430 - INFO - Support 2 (S2):    35.06
+2025-10-02 19:35:24,430 - INFO - Support 3 (S3):    -36.30
+2025-10-02 19:35:24,431 - INFO - ==================================================
+
+2025-10-02 19:35:24,431 - INFO - [7/7] Processing: 47600CE.parquet.gz
+2025-10-02 19:35:24,467 - INFO -   ✓ Saved 5-min candles: 47600CE_5min.csv
+2025-10-02 19:35:24,468 - INFO - 
+==================================================
+2025-10-02 19:35:24,468 - INFO - Fibonacci Pivot Points for: 47600CE.parquet.gz
+2025-10-02 19:35:24,469 - INFO - ==================================================
+2025-10-02 19:35:24,469 - INFO - Pivot (P):         15.12
+2025-10-02 19:35:24,469 - INFO - --------------------------------------------------
+2025-10-02 19:35:24,469 - INFO - Resistance 3 (R3): 60.32
+2025-10-02 19:35:24,469 - INFO - Resistance 2 (R2): 43.05
+2025-10-02 19:35:24,469 - INFO - Resistance 1 (R1): 32.38
+2025-10-02 19:35:24,469 - INFO - --------------------------------------------------
+2025-10-02 19:35:24,469 - INFO - Support 1 (S1):    -2.15
+2025-10-02 19:35:24,469 - INFO - Support 2 (S2):    -12.82
+2025-10-02 19:35:24,469 - INFO - Support 3 (S3):    -30.08
+2025-10-02 19:35:24,469 - INFO - ==================================================
+
+2025-10-02 19:35:24,472 - INFO - 
+✓ Fibonacci pivot points saved to: data/candles/BANKNIFTY/5min_candles/fibonacci_pivots_summary.csv
+2025-10-02 19:35:24,472 - INFO - 
+============================================================
+2025-10-02 19:35:24,472 - INFO - PROCESSING SUMMARY
+2025-10-02 19:35:24,472 - INFO - ============================================================
+2025-10-02 19:35:24,472 - INFO - Total files found:       7
+2025-10-02 19:35:24,472 - INFO - Successfully processed:  7
+2025-10-02 19:35:24,472 - INFO - Skipped (no data):       0
+2025-10-02 19:35:24,472 - INFO - Failed (errors):         0
+2025-10-02 19:35:24,472 - INFO - ============================================================
+2025-10-02 19:35:24,472 - INFO - 
+Output locations:
+2025-10-02 19:35:24,472 - INFO -   • 5-min candles: data/candles/BANKNIFTY/5min_candles
+2025-10-02 19:35:24,472 - INFO -   • Pivot points:  data/candles/BANKNIFTY/5min_candles/fibonacci_pivots_summary.csv
+2025-10-02 19:35:24,472 - INFO -   • Detailed logs: processing.log
+2025-10-02 19:35:24,472 - INFO - ============================================================
+

@@ -1,0 +1,5 @@
+# Ignore the large data folder
+# data/
+
+# Ignore the Python virtual environment
+my_project_env/
