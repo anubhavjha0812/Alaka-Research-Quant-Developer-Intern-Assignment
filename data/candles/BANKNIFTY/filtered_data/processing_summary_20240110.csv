@@ -1,0 +1,8 @@
+filename,target_date,records_count,output_file
+47400CE.parquet.gz,2024-01-10,375,47400CE_20240110_full_day.csv
+47100CE.parquet.gz,2024-01-10,375,47100CE_20240110_full_day.csv
+47800PE.parquet.gz,2024-01-10,375,47800PE_20240110_full_day.csv
+46900PE.parquet.gz,2024-01-10,375,46900PE_20240110_full_day.csv
+47400PE.parquet.gz,2024-01-10,375,47400PE_20240110_full_day.csv
+47200CE.parquet.gz,2024-01-10,375,47200CE_20240110_full_day.csv
+47600CE.parquet.gz,2024-01-10,375,47600CE_20240110_full_day.csv

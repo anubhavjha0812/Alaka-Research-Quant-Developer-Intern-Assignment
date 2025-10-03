@@ -111,6 +111,7 @@ def process_financial_data():
 
             # Filter for target date
             df[timestamp_column] = pd.to_datetime(df[timestamp_column])
+
             df_filtered = df[df[timestamp_column].dt.date == pd.to_datetime('2024-01-10').date()].copy()
 
             if df_filtered.empty:
